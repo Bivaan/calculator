@@ -1,0 +1,34 @@
+:root{
+	--bg:#0f1724;
+	--panel:#1b2430;
+	--display:#0b1220;
+	--btn-light:#d4d7dc;
+	--btn-dark:#33373b;
+	--accent:#ff9f0a;
+}
+*{box-sizing:border-box;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+html,body{height:100%;}
+body{
+	margin:0;
+	background:linear-gradient(180deg,var(--bg),#07101a);
+	display:flex;align-items:center;justify-content:center;padding:24px;
+}
+.calculator{
+	width:360px;max-width:95vw;background:linear-gradient(180deg,var(--panel),#11151b);border-radius:28px;padding:18px;box-shadow:0 10px 30px rgba(2,6,23,0.7);
+}
+.display{background:var(--display);color:#fff;border-radius:20px;padding:20px 16px;margin-bottom:14px;min-height:116px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end}
+.subdisplay{color:rgba(255,255,255,0.6);font-size:16px;height:18px;align-self:flex-end}
+.value{font-size:48px;font-weight:600;line-height:1;margin-top:2px}
+.buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.btn{background:linear-gradient(180deg,#2b2f33,#1f2225);color:var(--btn-light);border-radius:12px;padding:18px;font-size:20px;border:0;box-shadow:0 4px rgba(0,0,0,0.2);cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.btn-gray{background:linear-gradient(180deg,#e0e0e0,#c7c7c7);color:#0a0a0a}
+.btn-op{background:linear-gradient(180deg,var(--accent),#ff7a00);color:#fff}
+.btn-eq{background:linear-gradient(180deg,#34c759,#0fa95b);color:#fff}
+.btn-zero{grid-column:span 2;border-radius:14px;padding-left:26px;text-align:left}
+
+@media (max-width:420px){
+	.calculator{width:320px}
+	.value{font-size:40px}
+}
+
